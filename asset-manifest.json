@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/CAlculator/static/css/main.f22edb8a.css",
-    "main.js": "/CAlculator/static/js/main.fd8f30a7.js",
-    "index.html": "/CAlculator/index.html",
-    "main.f22edb8a.css.map": "/CAlculator/static/css/main.f22edb8a.css.map",
-    "main.fd8f30a7.js.map": "/CAlculator/static/js/main.fd8f30a7.js.map"
+    "main.css": "/Calculator/static/css/main.6e28898e.css",
+    "main.js": "/Calculator/static/js/main.fd8f30a7.js",
+    "index.html": "/Calculator/index.html",
+    "main.6e28898e.css.map": "/Calculator/static/css/main.6e28898e.css.map",
+    "main.fd8f30a7.js.map": "/Calculator/static/js/main.fd8f30a7.js.map"
   },
   "entrypoints": [
-    "static/css/main.f22edb8a.css",
+    "static/css/main.6e28898e.css",
     "static/js/main.fd8f30a7.js"
   ]
 }
